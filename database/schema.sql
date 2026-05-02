@@ -92,14 +92,6 @@ ADD CONSTRAINT test_result_ibfk_1
 FOREIGN KEY (application_id)
 REFERENCES APPLICATION(application_id);
 
-CREATE TABLE RESUME (
-    resume_id INT PRIMARY KEY,
-    student_id INT,
-    resume_link VARCHAR(100),
-    last_updated DATE,
-    FOREIGN KEY (student_id) REFERENCES STUDENT(student_id)
-);
-
 CREATE TABLE DRIVE_SKILLS (
     drive_id INT,
     skill_id INT,
@@ -152,11 +144,6 @@ INSERT INTO APPLICATION VALUES (303, 3, 201, CURDATE(), 'Selected');
 INSERT INTO TEST_RESULT VALUES (401, 301, 85, 90, 'Qualified');
 INSERT INTO TEST_RESULT VALUES (402, 302, 70, 75, 'Qualified');
 INSERT INTO TEST_RESULT VALUES (403, 303, 95, 92, 'Selected');
-
--- RESUME DATA
-INSERT INTO RESUME VALUES (501, 1, 'resume_shreya.pdf', CURDATE());
-INSERT INTO RESUME VALUES (502, 2, 'resume_rahul.pdf', CURDATE());
-INSERT INTO RESUME VALUES (503, 3, 'resume_molika.pdf', CURDATE());
 
 -- DRIVE SKILLS
 INSERT INTO DRIVE_SKILLS VALUES (201, 1);
